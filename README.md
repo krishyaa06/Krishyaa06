@@ -1,215 +1,38 @@
-<!-- ═════════════ HEADER ═════════════ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:6C63FF,100:00D4FF&height=220&section=header&text=Soumya%20Bhandare&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Founder%20%40%20Prism%20Protocol&descAlignY=58&descSize=18" width="100%" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&multiline=false&width=680&lines=Hey+there%2C+I'm+Krishyaa+%F0%9F%91%8B;Founder+of+Prism+Protocol+%F0%9F%94%B7;Building+Multiplayer+.io+Games;JavaScript+%E2%80%A2+Node.js+%E2%80%A2+Real-time;Build.+Create.+Compete." alt="Typing SVG" />
-  </a>
-</p>
+# Hey, I'm Krishna Bhandare (`@krishyaa06`)
 
-<p align="center">
-  <a href="https://dc.gg/prismprotocol"><img src="https://img.shields.io/badge/Join%20Prism%20Protocol-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
-  <a href="https://instagram.com/prism_protocol_"><img src="https://img.shields.io/badge/@prism__protocol__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://x.com/krishyaa06"><img src="https://img.shields.io/badge/@krishyaa06-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=krishyaa06&style=for-the-badge&color=6C63FF&label=PROFILE+VIEWS" />
-</p>
+**16 y/o Solo Founder • AI & Full-Stack Builder • Creator Tech**
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
+Building **[UnfoundAI Studio](https://unfoundai.qd.je/)** — a 100% proprietary, zero-external-API AI Retention, Video Vision & Speech Studio for YouTube & Instagram creators.
 
-## 🧑‍💻 About Me
+[![Live App](https://img.shields.io/badge/Live_App-unfoundai.qd.je-E5C17B?style=for-the-badge)](https://unfoundai.qd.je/)
+[![Instagram](https://img.shields.io/badge/Instagram-@krishna.unfound-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/krishna.unfound)
 
-```js
-const krishyaa = {
-  name:      "Soumya Bhandare",
-  location:  "Chandrapur, India 🇮🇳",
-  role:      ["Founder @ Prism Protocol", "Game Developer"],
-  building:  ["Multiplayer .io Games", "Real-time Web Games", "Discord Bots"],
-  stack:     ["JavaScript", "TypeScript", "Node.js", "Socket.io", "Canvas"],
-  focus:     "Multiplayer first • Always",
-  motto:     "Build. Create. Compete.",
-};
-```
+</div>
 
-- 🔷 Founder of **Prism Protocol** — building competitive multiplayer games and communities
-- 🎮 Currently focused on **.io style multiplayer games** (then 2D → 3D)
-- ⚡ Real-time systems, WebSockets, and fast iteration
-- 🤖 Still ship Discord bots & developer tools on the side
+---
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
+## Featured Product — [UnfoundAI Studio](https://unfoundai.qd.je/)
 
-## 🔷 Prism Protocol
+> **Zero external AI APIs. Zero paid LLM keys. Built from scratch in Python.**
 
-<table>
-<tr>
-<td width="60%">
+- **Proprietary NLP Hook & Script Engine (`unfound_brain.py`)** — Unigram + Bigram Naive Bayes classification, vocal cadence & filler detection, 5-angle viral hook rewrites (English & Hinglish), thumbnail cover text, and 30-second visual scripts.
+- **Multimodal Video Vision & Speech AI (`video_vision.py`)** — Frame-by-frame OpenCV inspection (shot cuts, lighting, sharpness, face presence, motion) + offline word-to-word Whisper transcription, WPM pacing, and synced `.SRT` subtitle export.
+- **Link Audit & Creator Lab** — YouTube public transcript extraction, retention scoring, A/B Hook Battle, Teleprompter mode, and browser Read-Aloud playback.
+- **Privacy & Security First** — Signed `HttpOnly` sessions, Google & GitHub OAuth 2.0, CSRF/SSRF protection, and India DPDP Act 2023 compliance (bilingual notice, immediate video deletion, JSON export, account erasure, Grievance ticketing).
 
-**Prism Protocol** is evolving into a home for competitive multiplayer games and the people who build & play them.
+---
 
-| | |
-|---|---|
-| 🎮 **Multiplayer Games** | .io style → 2D → 3D |
-| ⚔️ **Competitive Play** | Fast matches, leaderboards, seasons |
-| 🏆 **Community** | Challenges, events & collabs |
-| 🛠️ **Tools & Bots** | Still shipping useful Discord tools |
+## Tech Stack
 
-<a href="https://dc.gg/prismprotocol"><img src="https://img.shields.io/badge/Enter%20the%20Protocol%20→-6C63FF?style=for-the-badge&logo=discord&logoColor=white" /></a>
+- **Backend & AI:** Python 3.11, SQLite, OpenCV, NumPy, PyAV, `faster-whisper`, Custom Naive Bayes & Keyphrase NLP
+- **Frontend:** HTML5, CSS3 (WebGL shader & particle UI), Vanilla JS (XSS-safe DOM & Web Speech API)
+- **Infra & Auth:** Docker, Render, DigitalPlat DNS (`unfoundai.qd.je`), Google & GitHub OAuth 2.0
 
-</td>
-<td width="40%" align="center">
-  <img src="https://raw.githubusercontent.com/krishyaa06/prism-protocol-calculator/main/assets/logo.png" width="180" alt="Prism Protocol" />
-</td>
-</tr>
-</table>
+---
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
+## Connect
 
-## 🎮 Current Focus — Multiplayer Games
-
-> Everything I build from now is **multiplayer first**.
-
-**Roadmap:**
-1. Simple 2–8 player browser multiplayer (Socket.io + Canvas)
-2. Full .io style games
-3. Proper 2D multiplayer
-4. 3D multiplayer later
-
-**Tech I’m using / learning hard:**
-- Node.js + Socket.io
-- HTML5 Canvas / game loop
-- Client-server architecture & state sync
-- Latency handling & basic prediction
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
-
-## 🤖 Discord Bots
-
-<p align="center">
-  <a href="https://krishyaa06.github.io/prism-bots-panel/"><img src="https://img.shields.io/badge/Prism_Bots_Panel-Invite_·_Dashboard_·_Premium-6C63FF?style=for-the-badge&logo=discord&logoColor=white" /></a>
-</p>
-
-**Free music bots** — SoundCloud search, 24/7 radio, audio filters and a web dashboard. Free forever, 💎 Premium from ₹99/month.
-
-<table>
-<tr>
-<td align="center" width="20%"><a href="https://github.com/krishyaa06/cosmicmix-dj-bot"><img src="https://raw.githubusercontent.com/krishyaa06/cosmicmix-dj-bot/main/assets/logo.png" width="64" alt="CosmicMix DJ" /><br /><b>CosmicMix</b></a><br /><sub>Futuristic DJ for your galaxy of friends.</sub></td>
-<td align="center" width="20%"><a href="https://github.com/krishyaa06/echoarena-player"><img src="https://raw.githubusercontent.com/krishyaa06/echoarena-player/main/assets/logo.png" width="64" alt="EchoArena Player" /><br /><b>EchoArena</b></a><br /><sub>Low-latency music for gaming squads and voice lobbies.</sub></td>
-<td align="center" width="20%"><a href="https://github.com/krishyaa06/midnight-vibes-bot"><img src="https://raw.githubusercontent.com/krishyaa06/midnight-vibes-bot/main/assets/logo.png" width="64" alt="Midnight Vibes" /><br /><b>Midnight</b></a><br /><sub>Dark, cinematic listening for late-night communities.</sub></td>
-<td align="center" width="20%"><a href="https://github.com/krishyaa06/neonpulse-music-bot"><img src="https://raw.githubusercontent.com/krishyaa06/neonpulse-music-bot/main/assets/logo.png" width="64" alt="NeonPulse" /><br /><b>NeonPulse</b></a><br /><sub>Low-latency music for gaming squads and voice lobbies.</sub></td>
-<td align="center" width="20%"><a href="https://github.com/krishyaa06/royalwave-dj-bot"><img src="https://raw.githubusercontent.com/krishyaa06/royalwave-dj-bot/main/assets/logo.png" width="64" alt="RoyalWave DJ" /><br /><b>RoyalWave</b></a><br /><sub>Luxury DJ with premium queue and playback controls.</sub></td>
-</tr>
-</table>
-
-**Prism Protocol toolkit** — private bots that run our own [Discord server](https://dc.gg/prismprotocol).
-
-<table>
-<tr>
-<td align="center" width="33%"><a href="https://github.com/krishyaa06/roomtone-discord-music-bot"><img src="https://raw.githubusercontent.com/krishyaa06/roomtone-discord-music-bot/main/assets/logo.png" width="56" alt="Roomtone" /><br /><b>Roomtone</b></a><br /><sub>Shared listening sessions</sub></td>
-<td align="center" width="33%"><a href="https://github.com/krishyaa06/prism-sentinel"><img src="https://raw.githubusercontent.com/krishyaa06/prism-sentinel/main/assets/logo.png" width="56" alt="Prism Sentinel" /><br /><b>Prism Sentinel</b></a><br /><sub>Moderation · XP · tickets</sub></td>
-<td align="center" width="33%"><a href="https://github.com/krishyaa06/prism-arena"><img src="https://raw.githubusercontent.com/krishyaa06/prism-arena/main/assets/logo.png" width="56" alt="Prism Arena" /><br /><b>Prism Arena</b></a><br /><sub>Hackathons · judging</sub></td>
-</tr>
-</table>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td colspan="2" valign="top">
-
-### ◇ [Prism AI](https://github.com/krishyaa06/prism-ai)
-Developer-first **AI workspace**: Markdown docs, ideas, ⌘K search and a **streaming AI assistant** (Groq, Gemini, OpenAI). Works offline in demo mode.
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-<a href="https://prism-ai-umber.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo%20→-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://github.com/krishyaa06/prism-ai"><img src="https://img.shields.io/badge/View%20Code%20→-00D4FF?style=for-the-badge&logo=github&logoColor=black" /></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🛡️ [Prism Sentinel](https://github.com/krishyaa06/prism-sentinel)
-All-in-one community bot: **moderation**, warnings, **leveling with rank cards**, tickets, polls, welcome messages and server stats.
-
-![discord.js](https://img.shields.io/badge/discord.js-v14-5865F2?style=flat-square&logo=discord&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-
-<a href="https://github.com/krishyaa06/prism-sentinel"><img src="https://img.shields.io/badge/View%20Code%20→-6C63FF?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-### ⚔️ [Prism Arena](https://github.com/krishyaa06/prism-arena)
-Hackathon bot: **events, teams, submissions, judge scoring**, live leaderboard, reminders, auto winners and **coding challenges**.
-
-![discord.js](https://img.shields.io/badge/discord.js-v14-5865F2?style=flat-square&logo=discord&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-
-<a href="https://github.com/krishyaa06/prism-arena"><img src="https://img.shields.io/badge/View%20Code%20→-FF5EA8?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ✨ [Prism Idea Forge](https://github.com/krishyaa06/prism-idea-forge)
-AI hackathon **idea generator**: problem, solution, stack, hour-by-hour **MVP plan**, pitch and README.
-
-<a href="https://krishyaa06.github.io/prism-idea-forge/"><img src="https://img.shields.io/badge/Live%20Demo%20→-6C63FF?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🔍 [Prism CodeLens](https://github.com/krishyaa06/prism-codelens)
-AI **code reviewer CLI**: bugs, security issues and smells, **score 0-100**, git diff mode, Markdown reports.
-
-<a href="https://github.com/krishyaa06/prism-codelens"><img src="https://img.shields.io/badge/View%20Code%20→-00B386?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-</td>
-</tr>
-</table>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
-
-## ⚙️ Prism Systems & Toolbox
-
-<details>
-<summary><b>12 Production-Grade Systems + 53 Tools</b> (click to expand)</summary>
-
-**Prism Systems** — Cloud-native, FinTech reference implementations with live simulators.
-
-**Prism Toolbox** — 53 small tools for developers & vibe coders (Dev Tools, Design Tools, Vibe Coding, CLI Tools).
-
-Full list available in the repositories.
-
-</details>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
-
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,nodejs,discord,git,github,vscode,linux,vercel&perline=8&theme=dark" />
-</p>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=krishyaa06&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00D4FF&icon_color=6C63FF&text_color=c9d1d9&count_private=true" />
-  <img height="165" src="https://streak-stats.demolab.com?user=krishyaa06&theme=tokyonight&hide_border=true&background=0d1117&ring=6C63FF&fire=00D4FF&currStreakLabel=00D4FF" />
-</p>
-
-<!-- ═════════════ FOOTER ═════════════ -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=800&color=6C63FF&center=true&vCenter=true&width=500&lines=%22Build.+Create.+Compete.%22;Thanks+for+visiting+%E2%9C%A8" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:6C63FF,100:0f0c29&height=120&section=footer" width="100%" />
+- **Live Website:** [https://unfoundai.qd.je](https://unfoundai.qd.je/)
+- **Instagram:** [@krishna.unfound](https://instagram.com/krishna.unfound)
