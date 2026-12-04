@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hey, I'm Krishna Bhandare (`@krishyaa06`)
+# Hey, I'm Soumya Prashant Bhandare
 
-**16 y/o Solo Founder • AI & Full-Stack Builder • Creator Tech**
+**16 y/o Solo Founder • AI & Full-Stack Builder • `@krishna.unfound`**
 
 Building **[UnfoundAI Studio](https://unfoundai.qd.je/)** — a 100% proprietary, zero-external-API AI Retention, Video Vision & Speech Studio for YouTube & Instagram creators.
 
